@@ -45,7 +45,7 @@ export async function signUp(_: FormState, form: FormData): Promise<FormState> {
     return { error: 'We could not create that account. Please try again.' };
   }
   if (data.session) redirect('/teams');
-  return { message: 'Check your email for a link to confirm your account.' };
+  return { message: 'Check your email for a link to confirm your account. If it is not there in a minute, look in your spam folder.' };
 }
 
 export async function signOut() {
