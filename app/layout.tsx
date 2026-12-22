@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'SaaS starter',
+  title: 'SaaS starter: teams and roles, enforced by the database',
   description: 'Teams, roles and invitations with Next.js and Supabase',
 };
 
