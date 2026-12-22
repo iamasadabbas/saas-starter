@@ -2,6 +2,8 @@
 
 **[Try the live demo](https://saas-starter-gray.vercel.app)**
 
+![The home page lets you view two companies' data as different people](docs/home.png)
+
 Teams, roles, invitations and projects with Next.js and Supabase, where the database itself keeps one customer's data away from another. Tests sign in as different people and try to break in.
 
 I built it to show how I would secure an app that an AI tool got to "it works on my screen".

@@ -17,18 +17,18 @@ export default async function Teams() {
   return (
     <>
       <Header email={user.email} />
-      <main>
+      <main className="inside">
         <h1>Your teams</h1>
         {invited.map((invitation) => (
-          <section key={invitation.id} className="card row spread">
+          <section key={invitation.id} className="notice row spread">
             <span>
               <strong>{invitation.team_name}</strong> invited you to join as {invitation.role}.
             </span>
             <ActionForm action={acceptInvitation} label="Join team" hidden={{ id: invitation.id }} />
           </section>
         ))}
-        {teams.data.length === 0 && <p className="muted">You are not in a team yet. Create one to begin.</p>}
-        <ul className="list">
+        {teams.data.length === 0 && <p className="empty">You are not in a team yet. Create one to begin.</p>}
+        <ul className="teams">
           {teams.data.map((team) => (
             <li key={team.id}><a href={`/teams/${team.id}`}>{team.name}</a></li>
           ))}

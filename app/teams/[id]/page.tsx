@@ -31,12 +31,12 @@ export default async function TeamPage({ params }: { params: Promise<{ id: strin
   return (
     <>
       <Header email={user.email} />
-      <main>
-        <p><a href="/teams">All teams</a></p>
+      <main className="inside">
+        <p className="back"><a href="/teams">All teams</a></p>
         <h1>{team.name}</h1>
 
         <h2>Projects</h2>
-        {projects.data!.length === 0 && <p className="muted">No projects yet.</p>}
+        {projects.data!.length === 0 && <p className="empty">No projects yet. Add the first one below.</p>}
         <ul className="list">
           {projects.data!.map((project) => (
             <li key={project.id} className="row spread">
